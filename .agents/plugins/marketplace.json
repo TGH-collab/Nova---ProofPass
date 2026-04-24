@@ -1,0 +1,20 @@
+{
+  "name": "local-proofpass-marketplace",
+  "interface": {
+    "displayName": "Local ProofPass Plugins"
+  },
+  "plugins": [
+    {
+      "name": "proofpass",
+      "source": {
+        "source": "local",
+        "path": "./plugins/proofpass"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProofPass Upload</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html"><img class="brand-mark" src="./assets/proofpass-mark.svg" alt="" /><span>ProofPass</span></a>
+      <nav class="nav-links"><a href="./upload.html">Upload</a><a href="./tasks.html">Tasks</a><a href="./evaluation.html">Evaluation</a><a href="./profile.html">Profile</a><a href="./opportunities.html">Jobs</a></nav>
+      <a class="nav-cta" href="./tasks.html">Task</a>
+    </header>
+    <main class="screen narrow-screen">
+      <div class="section-heading"><p class="eyebrow">Step 1</p><h2>Resume + Job Scope</h2><p>ProofPass needs both the resume and the job scope. That makes the generated task specific instead of generic.</p></div>
+      <div class="user-card">
+        <p class="eyebrow">User Database</p><h3>Candidate Record</h3>
+        <div class="form-grid">
+          <label>Full Name<input id="candidateName" type="text" value="Avery Morgan" /></label>
+          <label>Email<input id="candidateEmail" type="email" value="avery@example.com" /></label>
+        </div>
+        <p class="helper-text">Saved locally in this browser.</p>
+      </div>
+      <div class="upload-card" id="dropZone">
+        <input id="resumeFile" type="file" accept=".txt,.pdf,.doc,.docx" />
+        <div class="upload-icon">UP</div>
+        <h3>Drag & Drop Resume</h3>
+        <p id="fileStatus">Upload PDF, DOCX, TXT, or paste resume text below.</p>
+        <label class="file-btn" for="resumeFile">Choose File</label>
+      </div>
+      <textarea id="resumeText" class="resume-textarea" placeholder="Paste resume text here..."></textarea>
+      <div class="job-scope-card">
+        <p class="eyebrow">Target Job Prompt</p><h3>What job are you applying for?</h3>
+        <div class="form-grid">
+          <label>Job Title<input id="targetJob" type="text" placeholder="Marketing Coordinator" /></label>
+          <label>Company or Industry<input id="targetIndustry" type="text" placeholder="SaaS, banking, healthcare" /></label>
+        </div>
+        <label>Job Scope<textarea id="jobScope" placeholder="Paste the job description, responsibilities, required skills, and expected outcomes."></textarea></label>
+      </div>
+      <button id="analyzeBtn" class="primary-btn full-btn" type="button">Analyze and Generate Task</button>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.7.0/mammoth.browser.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

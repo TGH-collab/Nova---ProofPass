@@ -1,0 +1,48 @@
+{
+  "name": "proofpass",
+  "version": "0.1.0",
+  "description": "Build and improve ProofPass, a proof-of-work platform that replaces resumes with verified skill evidence.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "[TODO: https://proofpass.example.com]",
+  "repository": "[TODO: https://github.com/author/proofpass-plugin]",
+  "license": "MIT",
+  "keywords": [
+    "proof-of-work",
+    "resumes",
+    "career",
+    "skills",
+    "hiring"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ProofPass",
+    "shortDescription": "Create proof-of-work career flows with resume-aware task matching.",
+    "longDescription": "ProofPass helps build a full-stack proof-of-work platform where students and job seekers turn real skills into verified evidence, domain-specific evaluations, shareable profiles, and relevant opportunities.",
+    "developerName": "[TODO: Developer Name]",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "[TODO: https://proofpass.example.com]",
+    "privacyPolicyURL": "[TODO: https://proofpass.example.com/privacy]",
+    "termsOfServiceURL": "[TODO: https://proofpass.example.com/terms]",
+    "defaultPrompt": [
+      "Build the ProofPass six-screen app.",
+      "Add real resume text analysis.",
+      "Create domain-specific proof tasks."
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>ProofPass Task</title><link rel="stylesheet" href="./styles.css" /></head>
+  <body>
+    <header class="topbar"><a class="brand" href="./index.html"><img class="brand-mark" src="./assets/proofpass-mark.svg" alt="" /><span>ProofPass</span></a><nav class="nav-links"><a href="./upload.html">Upload</a><a href="./tasks.html">Tasks</a><a href="./evaluation.html">Evaluation</a><a href="./profile.html">Profile</a><a href="./opportunities.html">Jobs</a></nav><a class="nav-cta" href="./upload.html">New</a></header>
+    <main class="screen">
+      <div class="section-heading"><p class="eyebrow">Step 2</p><h2>Specific Proof Task</h2><p id="taskIntro">Generated from resume and job scope.</p></div>
+      <article class="analysis-card">
+        <p class="eyebrow">AI Analysis</p><h3 id="analysisDomain">Waiting</h3><p id="analysisSource" class="source-pill">Resume + job scope</p>
+        <div class="analysis-grid"><div><h4>Summary</h4><p id="analysisSummary"></p></div><div><h4>Missing Job Keywords</h4><ul id="missingSkills"></ul></div><div><h4>Recommended Roles</h4><ul id="recommendedRoles"></ul></div></div>
+        <div class="fit-panel"><div><h4>Job Fit</h4><p id="jobFitText"></p></div><div><h4>Generated Task Focus</h4><p id="taskFocusText"></p></div></div>
+        <div class="fit-panel"><div><h4>Match Evidence</h4><ul id="matchEvidence"></ul></div><div><h4>Resume Preview</h4><p id="textPreview"></p></div></div>
+      </article>
+      <div class="task-layout">
+        <article class="task-card" id="taskCard"></article>
+        <div class="submission-panel"><div class="criteria-box"><h3>AI Evaluation Criteria</h3><ul id="taskCriteria"></ul></div><textarea id="taskAnswer" placeholder="Write your task response here..."></textarea><button id="submitTaskBtn" class="primary-btn full-btn" type="button">Submit For AI Evaluation</button></div>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

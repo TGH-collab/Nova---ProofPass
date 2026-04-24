@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>ProofPass Evaluation</title><link rel="stylesheet" href="./styles.css" /></head>
+  <body>
+    <header class="topbar"><a class="brand" href="./index.html"><img class="brand-mark" src="./assets/proofpass-mark.svg" alt="" /><span>ProofPass</span></a><nav class="nav-links"><a href="./upload.html">Upload</a><a href="./tasks.html">Tasks</a><a href="./evaluation.html">Evaluation</a><a href="./profile.html">Profile</a><a href="./opportunities.html">Jobs</a></nav><a class="nav-cta" href="./profile.html">Profile</a></header>
+    <main class="screen">
+      <div class="section-heading"><p class="eyebrow">Step 3</p><h2>AI Evaluation Dashboard</h2><p>Scored against the job scope, domain evidence, and proof quality.</p></div>
+      <div class="evaluation-grid">
+        <article class="dashboard-card score-card"><span id="scoreValue">--</span><p>/100 Proof Score</p><b id="levelBadge">Pending</b></article>
+        <article class="dashboard-card"><h3>Skill Breakdown</h3><div id="skillBreakdown" class="skill-list"></div></article>
+        <article class="dashboard-card strength-card"><h3>Strengths</h3><ul id="strengthsList"></ul></article>
+        <article class="dashboard-card weakness-card"><h3>Weaknesses</h3><ul id="weaknessesList"></ul></article>
+        <article class="dashboard-card suggestions-card"><h3>Suggestions</h3><p id="suggestionsText"></p></article>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
